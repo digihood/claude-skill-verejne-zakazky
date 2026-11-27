@@ -1,0 +1,12 @@
+# Měsíční snapshoty ISVZ a cache profilů - veřejná data, stáhnou se znovu
+data/
+
+# Generovaná databáze
+zakazky.db
+
+# Výstupy dotazů. Obsahují jmenné e-maily a telefony kontaktních osob
+# zadavatelů, tedy osobní údaje - do repozitáře nepatří.
+*.xlsx
+
+__pycache__/
+*.pyc
